@@ -1,0 +1,6 @@
+.env
+node_modules/
+testEmailMultiple.js
+testRegistration.js
+
+config/alumniStudent.json
